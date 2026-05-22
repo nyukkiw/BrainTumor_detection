@@ -1,0 +1,90 @@
+# ═══════════════════════════════════════════════
+# DATASET & DATA
+# ═══════════════════════════════════════════════
+/dataset
+/dataset_backup
+/data
+/temp_train
+/temp_val
+/temp_test
+*.zip
+*.tar.gz
+*.rar
+
+# ═══════════════════════════════════════════════
+# MODEL & CHECKPOINT FILES
+# ═══════════════════════════════════════════════
+*.keras
+*.h5
+*.hdf5
+*.pth
+*.pt
+*.onnx
+*.pkl
+*.pickle
+*.joblib
+model_checkpoint
+best_model*
+
+# ═══════════════════════════════════════════════
+# OUTPUT FILES (Generated during training)
+# ═══════════════════════════════════════════════
+*.png
+*.jpg
+*.jpeg
+*.gif
+training_history.png
+confusion_matrix.png
+output/
+results/
+logs/
+
+# ═══════════════════════════════════════════════
+# JUPYTER & PYTHON
+# ═══════════════════════════════════════════════
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+__pycache__/
+*.py[cod]
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# ═══════════════════════════════════════════════
+# VIRTUAL ENVIRONMENTS
+# ═══════════════════════════════════════════════
+venv/
+env/
+ENV/
+.venv/
+.env
+
+# ═══════════════════════════════════════════════
+# IDE & EDITOR
+# ═══════════════════════════════════════════════
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.sublime-workspace
+*.sublime-project
+
+# ═══════════════════════════════════════════════
+# OS FILES
+# ═══════════════════════════════════════════════
+.DS_Store
+Thumbs.db
+.DS_Store?
+._*
+
+# ═══════════════════════════════════════════════
+# CACHE & TEMP
+# ═══════════════════════════════════════════════
+*.cache
+.cache/
+*.tmp
+*.bak
+*~
